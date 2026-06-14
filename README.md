@@ -102,17 +102,6 @@ curl -X POST http://localhost:8000/chat \
 
 ---
 
-## 📈 Resume Impact
-
-This project demonstrates:
-- ✅ **LLM integration** (Google Gemini API)
-- ✅ **RAG systems** (knowledge retrieval + prompt augmentation)
-- ✅ **REST API development** (FastAPI with 3 endpoints)
-- ✅ **Prompt Engineering** (structured output, context injection)
-- ✅ **Python** (backend, data structures, async)
-- ✅ **Git/GitHub** (version control)
-- ✅ **AI application development** (end-to-end product)
-
 ---
 
 ## 👩‍💻 Author
